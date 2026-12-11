@@ -99,5 +99,6 @@ export function Intro({ to, from, gift, blocked, onUnlock, onReveal, onFinish })
         {blocked ? '推门进去（会开启音乐）' : '推门进去'}<ArrowRight size={16} />
       </button>}
     </div>
+    <p className="intro-credit">作者：川野 · 抖音号：83462624018</p>
   </section>
 }
