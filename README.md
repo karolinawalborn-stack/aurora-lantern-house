@@ -2,7 +2,7 @@
 
 > 外面很冷，这里有一盏为你留的灯。
 
-极光雪夜里，一间剖开正面墙的圣诞小木屋立在雪地上，身后是松林、远山和极光。收礼人推门进去，先点亮窗台上那盏灯，屋里才一点点暖起来：串灯依次亮起，壁炉升温，小圆桌上的信封开始发光。小屋里还藏着八处可以互动的地方，每找到一处，路边木牌的铜牌上就亮一颗星（共十七颗）。
+极光雪夜里，一间剖开正面墙的圣诞小木屋立在雪地上，身后是松林、远山和极光。收礼人推门进去，先点亮窗台上那盏灯，屋里才一点点暖起来：串灯依次亮起，壁炉升温，小圆桌上的信封开始发光。屋里屋外一共藏着十七处可以互动的地方，每找到一处，路边木牌的铜牌上就亮一颗星，集齐十七颗有终章。
 
 本项目基于 [wdaaaa/aurora-noel](https://github.com/wdaaaa/aurora-noel)（MIT）改造，保留其技术栈与极光、飘雪、辉光、相册、音频、存储和分享能力。
 
@@ -29,6 +29,8 @@
 需要 Node.js 22.12+ 与 pnpm 或 npm。
 
 ```bash
+git clone https://github.com/karolinawalborn-stack/aurora-lantern-house.git
+cd aurora-lantern-house
 pnpm install
 pnpm dev          # 开发
 pnpm build        # 生产构建（单个 JS chunk，便于导出礼物文件）
